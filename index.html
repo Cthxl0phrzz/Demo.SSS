@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2082 Batch | SchoolChoun Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <section class="cover-banner" id="coverBanner">
+      <div class="cover-overlay"></div>
+      <div class="cover-content">
+        <div class="cover-text">
+          <p class="eyebrow">2082 Batch Group Photo</p>
+          <h1>Batch of 2082</h1>
+          <p class="cover-sub">Choose your full batch photo to display at the top.</p>
+          <input id="coverInput" type="file" accept="image/*" style="margin-top:8px;" />
+          <img id="previewImage" src="cover.jpg" alt="Preview" style="max-width:300px; display:none; margin-top:8px; border-radius:8px; border:1px solid rgba(255,255,255,0.25);" />
+        </div>
+      </div>
+    </section>
+    <header class="hero" id="hero">
+      <div class="hero-content">
+        <p class="eyebrow">SchoolChoun Secondary School</p>
+        <h1>2082 Batch Digital Profile Platform</h1>
+        <p class="hero-lead">A modern student & teacher Gallery with search, GPA filters, interactive profiles, and dark mode.</p>
+        <div class="hero-actions">
+          <button id="ctaExplore" class="btn btn-primary">Explore Profiles</button>
+          <button id="toggleTheme" class="btn btn-outlined">Dark Mode</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card">
+          <p class="chip">2082 Batch</p>
+          <h2>Students and Teachers of SEC A </h2>
+          <p>Students: <strong id="summaryStudents">0</strong> • Teachers: <strong id="summaryTeachers">0</strong></p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content" id="mainContent">
+      <section class="controls">
+        <div class="control-group">
+          <div>
+            <p class="eyebrow">Directory</p>
+            <h2>Student & Teacher Profiles</h2>
+          </div>
+          <div class="button-set">
+            <button id="showStudentBtn" class="btn btn-pill active">Students</button>
+            <button id="showTeacherBtn" class="btn btn-pill">Teachers</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="Search by name, roll, behavior..." autocomplete="off">
+          </label>
+
+          <label class="range-box">
+            <span>Min GPA: <strong id="gpaValue">0.00</strong></span>
+            <input id="gpaFilter" type="range" min="0" max="4" step="0.1" value="0">
+          </label>
+        </div>
+      </section>
+
+      <section class="cards" id="profileGrid"></section>
+    </main>
+
+    <div class="modal hidden" id="detailsModal" role="dialog" aria-modal="true">
+      <div class="modal-panel">
+        <button id="closeModal" class="close-btn" aria-label="Close">×</button>
+        <img id="detailsImage" src="" alt="Profile Image">
+        <h3 id="detailsName"></h3>
+        <p id="detailsType" class="tag"></p>
+        <pre id="detailsText"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
