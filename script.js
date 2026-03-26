@@ -6,7 +6,7 @@ const students = [
   { name:"Aayush Tamang", roll:5, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
   { name:"Aayush Katwal", roll:6, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
   { name:"Bikesh Shrestha", roll:7, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
-  { name:"Forget", roll:8, mentality:"...", gpa:0.0, dob:"0000-00-00", image:""    },
+  { name:"Bimila Bhandari", roll:8, mentality:"...", gpa:0.0, dob:"0000-00-00", image:""    },
   { name:"Chitrakala Subedi", roll:9, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
   { name:"Damarkumari Shrestha", roll:10, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
   { name:"David Tajpuriya", roll:11, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
@@ -34,13 +34,13 @@ const students = [
 { name:"Ridam Khadka", roll:33, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 { name:"Raj Siwal ", roll:34, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 { name:"Ridima Paudel", roll:35, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
-{ name:"forget", roll:36, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
+{ name:"Riyasha Bhandari", roll:36, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 {   name:"Saphal Dahal", roll:37, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 { name:"Samikshya Niroula ", roll:38, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 { name:"Sadikshya Bhandari", roll:39, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 { name:"Sagar Rokka", roll:40, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
 {   name:"Yuna Thapa", roll:41, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"" },
-{ name:"YunchhoHang Limbu", roll:42, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"YunchhoHang Limbu.jpeg" },
+{ name:"YunchhoHang Limbu", roll:42, mentality:"...", gpa:0.0, dob:"0000-00-00", image:"YunchhoHang limbu.jpeg" },
 ];
 
 const teachers = [
